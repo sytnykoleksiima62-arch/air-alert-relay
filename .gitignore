@@ -1,0 +1,9 @@
+firmware/air_alert_relay/secrets.h
+firmware/air_alert_relay/build/
+server/secrets*.json
+server/.wrangler/
+server/node_modules/
+measurements/keys.ini
+measurements/*.log
+__pycache__/
+*.bin
